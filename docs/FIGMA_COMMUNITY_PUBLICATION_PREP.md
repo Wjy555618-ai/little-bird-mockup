@@ -1,8 +1,8 @@
 # 小鸟样机 Figma Community 上架准备
 
-核对日期：2026-11-01
+最近核对：2026-12-01
 生命周期：`UNPUBLISHED`
-当前状态：`PUBLICATION_AUTHORIZED`——工程开发门禁、品牌权利确认、用户冻结的上架材料、公开支持/安全入口和正式 Figma plugin ID 已完成；决定人已授权公开 GitHub 与最终 Figma Publish。正式 REL 制品与发布级验证仍待完成。
+当前状态：`PUBLICATION_AUTHORIZED`，Community 上架资料已重新提交审核。Figma 页面最近显示发布者为 `王贞涛-UED`、状态为 `In review`、插件 ID 为 `1698731404284779274`；页面代码仍显示 Version 1。`v0.1.2` 的 GitHub 标签及本地 REL 包不能证明该代码版本已上传 Figma，也不能证明审核通过。
 
 本文件只记录已经由代码、现有合同或决定人明确决定的发布事实。2026-11-01，决定人 Wang Zhentao 已明确授权创建公开 GitHub 仓库、配置 Issues 与私密漏洞报告、提交 Figma 审核，并在发布门禁通过后执行最终 Publish；账号登录、验证码和双重验证仍由决定人本人完成。
 
@@ -93,11 +93,12 @@
 
 - 小鸟参考图及衍生标志的公开使用权已由决定人 Wang Zhentao 于 2026-11-01 确认。
 - 图标、主缩略图、四张轮播图和推广文案已由决定人确认并冻结。
-- 公开 GitHub 仓库、Issues 与 Private Vulnerability Reporting 已建立并验证；代码推送、线上 CI 与默认分支内容仍需单独验证。
-- 在 Figma 账号启用双重验证，确认发布者身份与 Community 发布资格。
+- 公开 GitHub 仓库、Issues 与 Private Vulnerability Reporting 已建立；2026-12-01 核对 `origin/main` 为 `564482d`，该提交最近一次每周 CI 运行成功。
+- Figma 上架资料已在同一个 plugin ID 下由 `王贞涛-UED` 提交审核；审核结论与代码版本需要分别核对。
 - 正式 Figma plugin ID `1698731404284779274` 已生成，并写入 `config/plugin.config.json` 与 `config/figma-community.json`。
 - 发布前运行 `pnpm release:version <major.minor.patch>`，形成干净提交并推送 `origin`；只创建与该提交、`package.json` 和 `config/plugin.config.json` 完全一致的 `v<version>` 标签。
-- 生成唯一 REL 制品并在 macOS、Windows、人工无障碍和真实 Figma 关键任务中完成发布级证据。
+- `v0.1.2` 已可从干净标签生成唯一 REL 制品。正式代码更新必须独立核对制品与 Figma 版本；内部 `PUBLISH_READY` 成熟度门禁仍要求真实 Figma 关键任务、平台矩阵、性能、人工无障碍和信任审查证据。
+- 2026-12-01 决定人明确选择先提交 Figma 审核，不把 Windows 实测作为本次提交的前置条件。此决定不等于 Windows 已验证，也不改变现有 `PUBLISH_READY` 成熟度声明的证据要求。
 - 发布门禁全部通过后，产品层发布授权无需重做；实际平台提交仍遵守 Figma 与执行环境要求的临提交确认。遇到登录、验证码或双重验证时暂停，并用最短步骤引导决定人本人完成。
 
 ## 7. 官方来源
