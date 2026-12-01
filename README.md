@@ -88,14 +88,12 @@ pnpm catalog
 
 任何素材、坐标、分类或渲染元数据发生变化，旧技术 QA 与正式入库批准都会失效。新对话先运行 `pnpm asset:contract:check` 和 `pnpm asset:status`，不得从聊天记忆推断批准。
 
-## 正式发布前仍需完成
+## 发布状态与验证边界
 
-- 阶段零正式目录已首次手动部署到 `https://unrivaled-cat-56bfe7.netlify.app`；该事实只证明白名单静态目录已发布，不证明真实 Figma 线上闭环、中国大陆长期稳定性或 Figma 社区上架。
-- `config/plugin.config.json` 已绑定准确阶段零 manifest；正式插件 ID 仍为空，因此正式 REL 包和 Figma Community 提交仍应失败关闭。
-- 任何第二次 Netlify 上传、重新部署或额外额度消耗必须先获得 Wang Zhentao 新的明确同意。
-- 禁止直接修改 `plugin/ui.js` 或生成的 `plugin/manifest.json` 来“绑定生产”。`pnpm release:check` 会拒绝 `.example`、localhost、全零/空 ID、开发权限、脏工作区、无远端和无对应版本标签。
-- 当前 5 个 r3 已进入本地正式库，但不能因此宣称插件已对外发布或已达到成熟成功产品的外部证据标准。
-- 当前已完成本机Chrome 500项目录烟测和本地回滚机制验证，但正式REL候选的完整Figma任务、Windows、最低设备性能、人工无障碍、真实回滚演练和外部用户证据仍必须按 [`docs/PRODUCTION_DEVELOPMENT_CONTRACT.md`](docs/PRODUCTION_DEVELOPMENT_CONTRACT.md) 补齐；自动测试通过不等于可发布或成功产品。
+- 截至 2026-12-01，正式插件 ID 为 `1698731404284779274`。Community 页面资料已在 `王贞涛-UED` 个人创作者名下重新提交审核；提交审核不等于审核通过或公开上架。Figma 页面显示的代码仍为 Version 1，不能把 GitHub 的 `v0.1.2` 标签或本地 REL 包当作已上传的插件代码版本。
+- 5 个正式样机所在的只读目录已部署到 `https://unrivaled-cat-56bfe7.netlify.app`。第二次 Netlify 上传或重新部署仍需决定人新的明确同意。
+- `pnpm release:check` 校验正式 ID、受限网络、干净提交、远端版本标签与不可覆盖的 REL 包。不要直接编辑生成的 `plugin/ui.js` 或 `plugin/manifest.json` 代替构建。
+- 工程检查和本机浏览器烟测已通过，但不能证明所有真实 Figma 任务、性能、无障碍或外部用户体验均无缺陷。内部 `PUBLISH_READY` 成熟度声明的完整证据仍按 [`docs/PRODUCTION_DEVELOPMENT_CONTRACT.md`](docs/PRODUCTION_DEVELOPMENT_CONTRACT.md) 核验；Windows 验证不作为本次 Figma 提交审核的前置条件。
 
 ## 质量与发布命令
 
