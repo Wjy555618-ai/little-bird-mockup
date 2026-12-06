@@ -64,7 +64,7 @@
   },
   "dependencies": {
     "pdfjs-dist": "^6.4.299",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
